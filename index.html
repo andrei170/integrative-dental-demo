@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Integrative Dental Solutions &middot; Wisconsin's First Holistic Dentist &middot; Pewaukee, WI</title>
+<meta name="description" content="Dr. Supriya Shetty has practiced biological and holistic dentistry in Pewaukee for over 12 years. SMART mercury-safe removal, zirconia ceramic implants, ozone therapy, biocompatibility testing. The first true holistic practice in the state of Wisconsin. Serving Milwaukee, Madison, Green Bay, and statewide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --sage: #7a9070;
+    --sage-soft: #a8bba0;
+    --forest: #2c4a3a;
+    --forest-deep: #1d3327;
+    --cream: #f7f3ec;
+    --bone: #ede5d4;
+    --rose-gold: #c8a888;
+    --rose-gold-deep: #a88565;
+    --terra: #a8552b;
+    --terra-deep: #8a4220;
+    --ink: #1f1a14;
+    --ink-soft: #4a4238;
+    --line: #d8cfba;
+    --white: #ffffff;
+    --display: 'Bebas Neue', sans-serif;
+    --serif: 'Cormorant Garamond', Georgia, serif;
+    --sans: 'Inter', system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--sans);
+    color: var(--ink);
+    background: var(--cream);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration: none; }
+  img { max-width: 100%; height: auto; display: block; }
+  .container { max-width: 1240px; margin: 0 auto; padding: 0 28px; }
+
+  /* Header */
+  header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(247, 243, 236, 0.96); backdrop-filter: blur(10px);
+    padding: 18px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+  .brand {
+    font-family: var(--serif);
+    font-size: 22px; font-weight: 600; letter-spacing: 0.3px;
+    color: var(--forest);
+    line-height: 1.1;
+  }
+  .brand small {
+    display: block;
+    font-family: var(--sans);
+    font-size: 10px; letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--rose-gold-deep);
+    font-weight: 600;
+    margin-top: 2px;
+  }
+  .nav-links { display: flex; gap: 32px; font-size: 14px; font-weight: 500; }
+  .nav-links a { color: var(--forest); transition: color 0.2s; }
+  .nav-links a:hover { color: var(--terra); }
+  .cta-btn {
+    background: var(--terra); color: var(--white);
+    padding: 13px 26px; border-radius: 2px;
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; transition: all 0.25s;
+    border: 1px solid var(--terra);
+    display: inline-block;
+  }
+  .cta-btn:hover { background: var(--terra-deep); border-color: var(--terra-deep); transform: translateY(-1px); }
+  .cta-btn-ghost {
+    background: transparent; color: var(--forest); border: 1px solid var(--forest);
+  }
+  .cta-btn-ghost:hover { background: var(--forest); color: var(--cream); }
+  @media (max-width: 880px) { .nav-links { display: none; } }
+
+  /* Hero */
+  .hero {
+    padding: 96px 0 88px;
+    background: linear-gradient(135deg, var(--forest) 0%, var(--forest-deep) 100%);
+    color: var(--cream);
+    position: relative; overflow: hidden;
+  }
+  .hero::before {
+    content: ''; position: absolute; top: -10%; right: -10%;
+    width: 720px; height: 720px;
+    background: radial-gradient(circle, rgba(168, 85, 43, 0.20), transparent 60%);
+    filter: blur(70px); pointer-events: none;
+  }
+  .hero::after {
+    content: ''; position: absolute; bottom: -20%; left: -10%;
+    width: 520px; height: 520px;
+    background: radial-gradient(circle, rgba(200, 168, 136, 0.18), transparent 65%);
+    filter: blur(60px); pointer-events: none;
+  }
+  .hero-grid {
+    display: grid; grid-template-columns: 1.25fr 1fr; gap: 72px; align-items: center;
+    position: relative; z-index: 2;
+  }
+  @media (max-width: 960px) { .hero-grid { grid-template-columns: 1fr; gap: 48px; } }
+  .hero-eyebrow {
+    font-size: 11px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--rose-gold); margin-bottom: 26px;
+  }
+  .hero h1 {
+    font-family: var(--serif); font-weight: 500;
+    font-size: clamp(42px, 5.5vw, 72px); line-height: 1.04;
+    margin-bottom: 28px; letter-spacing: -0.015em;
+    color: var(--cream);
+  }
+  .hero h1 em { color: var(--rose-gold); font-style: italic; font-weight: 600; }
+  .hero-sub {
+    font-size: 19px; color: rgba(247, 243, 236, 0.84);
+    margin-bottom: 40px; max-width: 580px; line-height: 1.6;
+  }
+  .hero-actions { display: flex; gap: 18px; flex-wrap: wrap; align-items: center; }
+  .hero-phone { color: rgba(247, 243, 236, 0.78); font-size: 13px; letter-spacing: 0.08em; }
+  .hero-phone strong { color: var(--cream); font-size: 17px; display: block; font-family: var(--serif); font-weight: 600; letter-spacing: 0; margin-top: 2px; }
+
+  .hero-card {
+    position: relative;
+    background: var(--cream);
+    border-radius: 4px;
+    padding: 40px 36px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.25);
+    border-top: 4px solid var(--rose-gold);
+  }
+  .hero-card-tag {
+    font-family: var(--display);
+    font-size: 14px; letter-spacing: 0.2em;
+    color: var(--terra); font-weight: 400;
+    margin-bottom: 18px;
+  }
+  .hero-card h3 {
+    font-family: var(--serif); font-weight: 600;
+    font-size: 30px; color: var(--forest); line-height: 1.15;
+    margin-bottom: 16px;
+  }
+  .hero-card-divider {
+    width: 56px; height: 2px; background: var(--rose-gold);
+    margin: 18px 0 22px;
+  }
+  .hero-card-stat {
+    display: flex; gap: 18px; padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .hero-card-stat:last-child { border-bottom: none; }
+  .hero-card-stat .num {
+    font-family: var(--serif); font-size: 38px; font-weight: 600;
+    color: var(--terra); line-height: 1; min-width: 64px;
+  }
+  .hero-card-stat .lbl {
+    font-size: 13px; color: var(--ink-soft); line-height: 1.4; padding-top: 6px;
+  }
+  .hero-card-stat .lbl strong { color: var(--forest); display: block; font-size: 14px; }
+
+  /* Trust band */
+  .trust {
+    background: var(--white); padding: 44px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .trust-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px;
+    text-align: center;
+  }
+  @media (max-width: 760px) { .trust-grid { grid-template-columns: repeat(2, 1fr); gap: 28px; } }
+  .trust-item .num {
+    font-family: var(--serif); font-size: 42px; font-weight: 600;
+    color: var(--forest); display: block; line-height: 1;
+  }
+  .trust-item .num em { color: var(--terra); font-style: normal; }
+  .trust-item .lbl {
+    font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--ink-soft); margin-top: 10px; font-weight: 600;
+  }
+
+  /* Section base */
+  section { padding: 104px 0; }
+  .section-header { text-align: center; max-width: 760px; margin: 0 auto 64px; }
+  .section-eyebrow {
+    font-size: 11px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--terra); margin-bottom: 18px;
+  }
+  .section-title {
+    font-family: var(--serif); font-weight: 500;
+    font-size: clamp(34px, 4.5vw, 54px); line-height: 1.08; color: var(--forest);
+    margin-bottom: 20px; letter-spacing: -0.015em;
+  }
+  .section-title em { color: var(--terra); font-style: italic; font-weight: 600; }
+  .section-sub { font-size: 18px; color: var(--ink-soft); line-height: 1.6; }
+
+  /* Philosophy band */
+  .philosophy { background: var(--bone); }
+  .philosophy-grid {
+    display: grid; grid-template-columns: 1fr 1.3fr; gap: 72px; align-items: center;
+  }
+  @media (max-width: 960px) { .philosophy-grid { grid-template-columns: 1fr; gap: 40px; } }
+  .philosophy h2 {
+    font-family: var(--serif); font-weight: 500;
+    font-size: clamp(34px, 4.2vw, 50px); line-height: 1.1;
+    color: var(--forest); margin-bottom: 22px; letter-spacing: -0.01em;
+  }
+  .philosophy h2 em { color: var(--terra); font-style: italic; font-weight: 600; }
+  .philosophy p {
+    font-size: 17px; color: var(--ink-soft); margin-bottom: 18px; line-height: 1.7;
+  }
+  .philosophy-quote {
+    font-family: var(--serif); font-style: italic;
+    font-size: 22px; color: var(--forest); padding: 26px 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    margin: 30px 0;
+    line-height: 1.45;
+  }
+  .philosophy-img {
+    aspect-ratio: 4/5; border-radius: 4px; overflow: hidden;
+    background: linear-gradient(135deg, var(--sage), var(--forest));
+    position: relative;
+    box-shadow: 0 24px 56px rgba(44, 74, 58, 0.18);
+  }
+  .philosophy-img-inner {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    color: var(--cream); padding: 40px; text-align: center;
+  }
+  .philosophy-img-inner .label {
+    font-family: var(--display); font-size: 14px; letter-spacing: 0.2em;
+    color: var(--rose-gold); margin-bottom: 16px;
+  }
+  .philosophy-img-inner .quote {
+    font-family: var(--serif); font-size: 28px; font-style: italic; line-height: 1.3;
+  }
+
+  /* Services grid */
+  .services-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;
+  }
+  @media (max-width: 1024px) { .services-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 680px) { .services-grid { grid-template-columns: 1fr; } }
+  .service {
+    background: var(--white); padding: 38px 32px; border-radius: 4px;
+    border: 1px solid var(--line); transition: all 0.3s;
+    position: relative; overflow: hidden;
+  }
+  .service::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+    background: var(--rose-gold); transform: scaleX(0); transform-origin: left;
+    transition: transform 0.35s;
+  }
+  .service:hover { border-color: var(--rose-gold); transform: translateY(-4px); box-shadow: 0 18px 44px rgba(44, 74, 58, 0.10); }
+  .service:hover::before { transform: scaleX(1); }
+  .service-tag {
+    display: inline-block; font-family: var(--display);
+    font-size: 12px; letter-spacing: 0.2em;
+    color: var(--terra); margin-bottom: 14px;
+  }
+  .service h3 {
+    font-family: var(--serif); font-size: 26px; font-weight: 600;
+    color: var(--forest); margin-bottom: 12px; line-height: 1.2;
+  }
+  .service-meta {
+    font-size: 13px; color: var(--ink-soft); margin-bottom: 18px;
+    padding-bottom: 16px; border-bottom: 1px solid var(--line);
+  }
+  .service-meta strong { color: var(--forest); }
+  .service p { color: var(--ink-soft); font-size: 15px; margin-bottom: 22px; line-height: 1.65; }
+  .service ul { list-style: none; margin-bottom: 24px; }
+  .service li {
+    font-size: 14px; color: var(--ink-soft); padding-left: 24px;
+    position: relative; margin-bottom: 9px; line-height: 1.55;
+  }
+  .service li::before {
+    content: '\2713'; position: absolute; left: 0; top: 0;
+    color: var(--sage); font-weight: 700; font-size: 14px;
+  }
+
+  /* Dr. Shetty bio */
+  .doctor { background: var(--forest); color: var(--cream); }
+  .doctor .section-eyebrow { color: var(--rose-gold); }
+  .doctor-grid {
+    display: grid; grid-template-columns: 0.9fr 1.2fr; gap: 72px; align-items: center;
+  }
+  @media (max-width: 960px) { .doctor-grid { grid-template-columns: 1fr; gap: 48px; } }
+  .doctor-portrait {
+    aspect-ratio: 4/5; border-radius: 4px; overflow: hidden;
+    background: linear-gradient(160deg, var(--sage), var(--forest-deep));
+    position: relative;
+    box-shadow: 0 28px 60px rgba(0,0,0,0.35);
+    border: 1px solid rgba(200, 168, 136, 0.3);
+  }
+  .doctor-portrait-inner {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column; align-items: center; justify-content: flex-end;
+    padding: 40px 32px; text-align: center;
+  }
+  .doctor-portrait-tag {
+    font-family: var(--display); font-size: 14px; letter-spacing: 0.22em;
+    color: var(--rose-gold); margin-bottom: 12px;
+  }
+  .doctor-portrait-name {
+    font-family: var(--serif); font-size: 30px; font-weight: 600;
+    color: var(--cream); line-height: 1.2;
+  }
+  .doctor-portrait-cred {
+    font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase;
+    color: rgba(247, 243, 236, 0.7); margin-top: 8px; font-weight: 600;
+  }
+  .doctor h2 {
+    font-family: var(--serif); font-weight: 500;
+    font-size: clamp(34px, 4.2vw, 50px); line-height: 1.1; color: var(--cream);
+    margin-bottom: 18px; letter-spacing: -0.01em;
+  }
+  .doctor h2 em { color: var(--rose-gold); font-style: italic; font-weight: 600; }
+  .doctor-credentials {
+    font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--rose-gold); margin-bottom: 26px; font-weight: 700;
+  }
+  .doctor p { font-size: 16px; color: rgba(247, 243, 236, 0.85); margin-bottom: 16px; line-height: 1.7; }
+  .doctor-quote {
+    font-family: var(--serif); font-style: italic;
+    font-size: 22px; color: var(--rose-gold); padding: 26px 0;
+    border-top: 1px solid rgba(200, 168, 136, 0.25);
+    border-bottom: 1px solid rgba(200, 168, 136, 0.25);
+    margin: 30px 0; line-height: 1.45;
+  }
+  .doctor-memberships {
+    display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px;
+  }
+  .membership {
+    display: inline-block; padding: 8px 14px;
+    background: rgba(200, 168, 136, 0.10);
+    border: 1px solid rgba(200, 168, 136, 0.35);
+    border-radius: 2px;
+    font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--rose-gold); font-weight: 600;
+  }
+
+  /* Areas we serve */
+  .areas { background: var(--cream); }
+  .areas-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px;
+    max-width: 960px; margin: 0 auto;
+  }
+  @media (max-width: 880px) { .areas-grid { grid-template-columns: repeat(2, 1fr); } }
+  .area-pill {
+    padding: 18px 20px;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 2px;
+    text-align: center;
+    transition: all 0.25s;
+  }
+  .area-pill:hover { border-color: var(--rose-gold); transform: translateY(-2px); box-shadow: 0 8px 22px rgba(44, 74, 58, 0.08); }
+  .area-pill .city {
+    font-family: var(--serif); font-size: 19px; font-weight: 600; color: var(--forest);
+    line-height: 1.2;
+  }
+  .area-pill .miles {
+    font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--ink-soft); margin-top: 4px; font-weight: 600;
+  }
+  .areas-note {
+    text-align: center; margin-top: 40px;
+    font-size: 14px; color: var(--ink-soft); font-style: italic;
+  }
+
+  /* FAQ section */
+  .faq { background: var(--bone); }
+  .faq-grid {
+    max-width: 880px; margin: 0 auto;
+    display: grid; gap: 18px;
+  }
+  .faq-item {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 28px 32px;
+    transition: all 0.25s;
+  }
+  .faq-item:hover { border-color: var(--rose-gold); }
+  .faq-item h4 {
+    font-family: var(--serif); font-size: 22px; font-weight: 600;
+    color: var(--forest); margin-bottom: 12px; line-height: 1.25;
+  }
+  .faq-item p {
+    font-size: 15px; color: var(--ink-soft); line-height: 1.7;
+  }
+
+  /* Testimonials */
+  .testimonials { background: var(--white); }
+  .test-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;
+  }
+  @media (max-width: 1024px) { .test-grid { grid-template-columns: 1fr; max-width: 640px; margin: 0 auto; } }
+  .test {
+    padding: 36px 32px; border: 1px solid var(--line); border-radius: 4px;
+    background: var(--cream); position: relative;
+  }
+  .test::before {
+    content: '\201C'; position: absolute; top: 16px; right: 28px;
+    font-family: var(--serif); font-size: 80px; color: var(--rose-gold);
+    line-height: 1; opacity: 0.4;
+  }
+  .stars { color: var(--terra); font-size: 17px; margin-bottom: 18px; letter-spacing: 3px; }
+  .test-quote {
+    font-family: var(--serif); font-size: 19px; font-style: italic;
+    color: var(--ink); margin-bottom: 24px; line-height: 1.5;
+  }
+  .test-author { font-size: 14px; color: var(--ink-soft); }
+  .test-author strong { color: var(--forest); display: block; font-size: 15px; font-style: normal; font-weight: 600; }
+
+  /* Final CTA */
+  .final-cta {
+    background: linear-gradient(135deg, var(--terra) 0%, var(--terra-deep) 100%);
+    color: var(--cream); text-align: center; padding: 110px 0;
+    position: relative; overflow: hidden;
+  }
+  .final-cta::before {
+    content: ''; position: absolute; top: -30%; left: 50%;
+    transform: translateX(-50%);
+    width: 800px; height: 800px;
+    background: radial-gradient(circle, rgba(200, 168, 136, 0.25), transparent 60%);
+    filter: blur(70px); pointer-events: none;
+  }
+  .final-cta .container { position: relative; z-index: 2; }
+  .final-cta h2 {
+    font-family: var(--serif); font-weight: 500;
+    font-size: clamp(38px, 5.2vw, 60px); line-height: 1.08;
+    margin-bottom: 22px; letter-spacing: -0.015em;
+  }
+  .final-cta h2 em { color: var(--rose-gold); font-style: italic; font-weight: 600; }
+  .final-cta p {
+    font-size: 19px; color: rgba(247, 243, 236, 0.92);
+    max-width: 640px; margin: 0 auto 44px; line-height: 1.6;
+  }
+  .final-actions {
+    display: flex; gap: 22px; justify-content: center; flex-wrap: wrap;
+    align-items: center;
+  }
+  .cta-btn-cream {
+    background: var(--cream); color: var(--terra); border-color: var(--cream);
+  }
+  .cta-btn-cream:hover { background: var(--white); color: var(--terra-deep); border-color: var(--white); }
+  .phone-large {
+    font-family: var(--serif); font-size: 30px; font-weight: 600;
+    color: var(--cream); display: flex; align-items: center; gap: 14px;
+  }
+
+  /* Footer */
+  footer {
+    background: var(--forest-deep); color: rgba(247, 243, 236, 0.7);
+    padding: 72px 0 36px;
+  }
+  .foot-grid {
+    display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 52px;
+    margin-bottom: 52px;
+  }
+  @media (max-width: 960px) { .foot-grid { grid-template-columns: 1fr 1fr; gap: 36px; } }
+  @media (max-width: 560px) { .foot-grid { grid-template-columns: 1fr; } }
+  footer h5 {
+    color: var(--rose-gold); font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase;
+    margin-bottom: 18px; font-weight: 700;
+  }
+  footer ul { list-style: none; }
+  footer li { margin-bottom: 9px; font-size: 14px; line-height: 1.5; }
+  footer a:hover { color: var(--rose-gold); }
+  .foot-bottom {
+    border-top: 1px solid rgba(200, 168, 136, 0.18); padding-top: 28px;
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 18px;
+    font-size: 12px; letter-spacing: 0.06em;
+  }
+  .foot-brand {
+    font-family: var(--serif); font-size: 24px; color: var(--cream);
+    margin-bottom: 18px; font-weight: 600; line-height: 1.2;
+  }
+  .foot-brand small {
+    display: block; font-family: var(--sans);
+    font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--rose-gold); font-weight: 600; margin-top: 4px;
+  }
+  .foot-tag {
+    font-family: var(--display); font-size: 13px; letter-spacing: 0.2em;
+    color: var(--rose-gold); margin-bottom: 18px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="#" class="brand">
+      Integrative Dental Solutions
+      <small>Pewaukee &middot; Since 1993</small>
+    </a>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#doctor">Dr. Shetty</a>
+      <a href="#areas">Areas Served</a>
+      <a href="#faq">Holistic FAQ</a>
+      <a href="#reviews">Reviews</a>
+    </nav>
+    <a href="#contact" class="cta-btn">Book a Consult</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="hero-eyebrow">Pewaukee &middot; Wisconsin &middot; Since 1993</div>
+      <h1>Wisconsin's first holistic dentist.<br>33 years. <em>The practice that trained the rest of the state.</em></h1>
+      <p class="hero-sub">Dr. Supriya Shetty has practiced biological and integrative dentistry in Pewaukee for over a decade. SMART mercury-safe removal, zirconia ceramic implants, ozone therapy, biocompatibility testing. The first true holistic dental practice founded in Wisconsin, and the clinic where five of the state's other holistic practitioners trained.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="cta-btn">Book a Holistic Consult</a>
+        <div class="hero-phone">Scheduling line<br><strong>262.691.4555</strong></div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="hero-card-tag">The Wisconsin First</div>
+      <h3>Holistic. Biological. Integrative.</h3>
+      <div class="hero-card-divider"></div>
+      <div class="hero-card-stat">
+        <span class="num">33</span>
+        <div class="lbl"><strong>Years on Capitol Drive</strong>Founded 1993. Same clinic. Same Pewaukee zip code.</div>
+      </div>
+      <div class="hero-card-stat">
+        <span class="num">5+</span>
+        <div class="lbl"><strong>Practitioners trained</strong>Dr. Shetty has mentored five-plus other holistic dentists now practicing across Wisconsin.</div>
+      </div>
+      <div class="hero-card-stat">
+        <span class="num">17</span>
+        <div class="lbl"><strong>Cities served statewide</strong>Milwaukee, Madison, Green Bay, Brookfield, Delafield, La Crosse, and beyond.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="trust">
+  <div class="container trust-grid">
+    <div class="trust-item">
+      <span class="num">1993</span>
+      <div class="lbl">Year Founded</div>
+    </div>
+    <div class="trust-item">
+      <span class="num">12<em>+</em></span>
+      <div class="lbl">Years Dr. Shetty in Practice</div>
+    </div>
+    <div class="trust-item">
+      <span class="num">IAOMT</span>
+      <div class="lbl">Member Practice</div>
+    </div>
+    <div class="trust-item">
+      <span class="num">Huggins</span>
+      <div class="lbl">Alliance Member</div>
+    </div>
+  </div>
+</section>
+
+<section class="philosophy">
+  <div class="container philosophy-grid">
+    <div class="philosophy-img">
+      <div class="philosophy-img-inner">
+        <span class="label">Our philosophy</span>
+        <p class="quote">"A healthy body starts with a healthy mouth."</p>
+      </div>
+    </div>
+    <div>
+      <div class="section-eyebrow" style="text-align: left;">Why Holistic Dentistry</div>
+      <h2>The mouth is connected to <em>everything.</em></h2>
+      <p>The mouth is the doorway to the rest of the body. The bacterial load, the metals, the inflammation, the airway, the bite: every one of these inputs reaches the heart, the gut, the immune system, and the brain through the bloodstream and the cranial nerves.</p>
+      <p>Holistic dentistry treats the mouth as part of the body, not a separate system. That means biocompatible materials. That means SMART-protocol mercury removal that protects both the patient and the practitioner. That means ozone therapy and ceramic implants for patients whose immune systems do not tolerate titanium. That means asking why your jaw clenches, not just fitting you with a night guard.</p>
+      <div class="philosophy-quote">"We do not treat teeth in isolation. We treat the person whose health depends on what we put into their mouth."</div>
+      <p>Integrative Dental Solutions has been doing this work since 1993. The category was not a category yet. There were no SMART protocols, no IABDM, no zirconia implants on the market. We helped build what holistic dentistry in Wisconsin looks like today.</p>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">What We Do</div>
+      <h2 class="section-title">Biological dentistry, <em>practiced fully.</em></h2>
+      <p class="section-sub">Eight service categories. Each one designed around biocompatibility, minimal invasion, and the patient's whole-body health, not just the tooth in front of us.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service">
+        <div class="service-tag">Signature Service</div>
+        <h3>SMART Mercury-Safe Amalgam Removal</h3>
+        <div class="service-meta"><strong>IAOMT SMART protocol</strong> &middot; Patient + provider + environment protection</div>
+        <p>Removing old silver-mercury fillings without releasing mercury vapor. Full rubber dam, high-volume external suction, supplemental oxygen, isolation drape. The protocol exists because the old way of drilling out amalgam exposed everyone in the room to neurotoxic vapor.</p>
+        <ul>
+          <li>Mercury vapor isolation per IAOMT SMART guidelines</li>
+          <li>Nutritional pre-load and post-detox guidance</li>
+          <li>Biocompatible replacement materials selected per patient</li>
+          <li>Supplemental oxygen for patient comfort</li>
+        </ul>
+      </div>
+
+      <div class="service">
+        <div class="service-tag">Ceramic Implant</div>
+        <h3>Zirconia Ceramic Dental Implants</h3>
+        <div class="service-meta"><strong>Metal-free</strong> &middot; For patients sensitive to titanium</div>
+        <p>Zirconia ceramic implants for patients whose immune systems react to titanium, who pursue a metal-free body protocol, or who want the white-ceramic aesthetic at the gumline that titanium can never deliver.</p>
+        <ul>
+          <li>One-piece and two-piece zirconia systems</li>
+          <li>Biocompatibility testing available pre-surgery</li>
+          <li>Ozone-assisted osseointegration support</li>
+          <li>Ceramic crown restoration to match</li>
+        </ul>
+      </div>
+
+      <div class="service">
+        <div class="service-tag">Ozone Therapy</div>
+        <h3>Ozone Dentistry</h3>
+        <div class="service-meta"><strong>Antimicrobial</strong> &middot; Non-antibiotic adjunct</div>
+        <p>Medical-grade ozone applied to extraction sites, root-canal-alternative treatment, periodontal pockets, and active decay. Ozone kills bacteria, viruses, and fungi on contact without antibiotics and without disrupting the patient's microbiome.</p>
+        <ul>
+          <li>Ozone water irrigation during cleanings</li>
+          <li>Ozone gas insufflation for periodontal pockets</li>
+          <li>Ozonated oil for soft-tissue healing</li>
+          <li>Cavitation site treatment after extractions</li>
+        </ul>
+      </div>
+
+      <div class="service">
+        <div class="service-tag">Biocompat Testing</div>
+        <h3>Biocompatibility Testing</h3>
+        <div class="service-meta"><strong>Material sensitivity screening</strong> &middot; Pre-treatment</div>
+        <p>Before we place a single restoration in your mouth, we can run serum biocompatibility testing to identify which materials your immune system will tolerate and which it will fight. The list of dental materials your body rejects is rarely what you would guess.</p>
+        <ul>
+          <li>Serum-based reactivity panel</li>
+          <li>Screens hundreds of dental materials</li>
+          <li>Personalized material list for restorations</li>
+          <li>Recommended for chemically sensitive patients</li>
+        </ul>
+      </div>
+
+      <div class="service">
+        <div class="service-tag">Holistic Perio</div>
+        <h3>Holistic Periodontal Therapy</h3>
+        <div class="service-meta"><strong>Microbiome-respecting</strong> &middot; Non-antibiotic</div>
+        <p>Gum disease is an inflammatory and microbial problem with downstream effects on the heart, the brain, and the pregnancy. We treat periodontal disease with ozone, biocompatible irrigants, PRP and PRF (platelet-rich plasma and fibrin), and nutritional support, not with broad-spectrum antibiotics that destroy the gut.</p>
+        <ul>
+          <li>Ozone-based deep cleaning</li>
+          <li>PRP and PRF tissue regeneration</li>
+          <li>Probiotic-based maintenance protocols</li>
+          <li>Bite and clench-pattern correction</li>
+        </ul>
+      </div>
+
+      <div class="service">
+        <div class="service-tag">Cosmetic</div>
+        <h3>Cosmetic Restorative &amp; Bioclear</h3>
+        <div class="service-meta"><strong>BPA-free composites</strong> &middot; Ceramic crowns &middot; Bioclear veneers</div>
+        <p>Cosmetic dentistry that does not require putting toxic materials into your mouth to get a beautiful smile. Bioclear injection-molded composite. Full-ceramic crowns. Biocompatible BPA-free composite fillings. Smile makeovers that look as good as they screen on every biocompat panel.</p>
+        <ul>
+          <li>Bioclear injection-molded composite</li>
+          <li>Full-ceramic zirconia crowns</li>
+          <li>BPA-free, fluoride-free composite fillings</li>
+          <li>Smile-design planning with patient input</li>
+        </ul>
+      </div>
+
+      <div class="service">
+        <div class="service-tag">Airway</div>
+        <h3>Sleep Apnea &amp; Airway-Centered Care</h3>
+        <div class="service-meta"><strong>Vivos system</strong> &middot; Myofunctional therapy</div>
+        <p>A surprising number of fatigue, jaw, headache, and behavioral complaints route back to a restricted airway. We screen, refer, and treat airway-driven sleep disordered breathing with oral appliances, Vivos system therapy, and myofunctional retraining of the tongue and jaw.</p>
+        <ul>
+          <li>Home sleep testing referral</li>
+          <li>Mandibular advancement appliances</li>
+          <li>Vivos airway-development protocol</li>
+          <li>Myofunctional therapy for tongue posture</li>
+        </ul>
+      </div>
+
+      <div class="service">
+        <div class="service-tag">Pediatric</div>
+        <h3>HealthyStart &amp; Pre-Orthodontic Airway Development</h3>
+        <div class="service-meta"><strong>Ages 2 to 12</strong> &middot; HealthyStart &middot; MyoBrace</div>
+        <p>Most adult orthodontic and airway problems are visible in the four-year-old face. Mouth-breathing, narrow palate, forward head posture, tongue thrust. Catching these patterns early with HealthyStart and MyoBrace pre-orthodontics often reduces or eliminates the need for braces and surgical interventions later.</p>
+        <ul>
+          <li>HealthyStart night-time appliance system</li>
+          <li>MyoBrace daytime trainer</li>
+          <li>Myo Munchee chewing therapy</li>
+          <li>Tongue-tie and lip-tie assessment</li>
+        </ul>
+      </div>
+
+      <div class="service">
+        <div class="service-tag">Aesthetics</div>
+        <h3>Holistic Facial Aesthetics</h3>
+        <div class="service-meta"><strong>PRP &middot; NightLase</strong> &middot; Conservative cosmetic</div>
+        <p>The face, the jaw, and the smile are one structure. We offer conservative aesthetic services that work with what your face is already doing: PRP-based skin therapy, NightLase laser tightening, and microneedling protocols that improve appearance without freezing musculature.</p>
+        <ul>
+          <li>PRP-based facial rejuvenation</li>
+          <li>NightLase laser tissue tightening</li>
+          <li>Conservative dermal protocols</li>
+          <li>Treatment plans built around your bite, not against it</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="doctor" class="doctor">
+  <div class="container doctor-grid">
+    <div class="doctor-portrait">
+      <div class="doctor-portrait-inner">
+        <div class="doctor-portrait-tag">Meet your dentist</div>
+        <div class="doctor-portrait-name">Dr. Supriya K. Shetty</div>
+        <div class="doctor-portrait-cred">DDS &middot; CIABDM &middot; Holistic Dentistry</div>
+      </div>
+    </div>
+    <div>
+      <div class="section-eyebrow">Meet Dr. Shetty</div>
+      <h2>The dentist <em>who built the category</em> in Wisconsin.</h2>
+      <div class="doctor-credentials">DDS &middot; CIABDM &middot; 12+ years in practice &middot; IAOMT &middot; Huggins Alliance</div>
+      <p>Dr. Supriya Shetty is the lead dentist at Integrative Dental Solutions and one of a small number of practicing biological dentists in the entire upper Midwest. She is a Certified member of the International Academy of Biological Dentistry and Medicine, a member of the International Academy of Oral Medicine and Toxicology, a Huggins Alliance practitioner, and a member of the International Association for Orthodontics.</p>
+      <p>Over the last decade-plus in Pewaukee, Dr. Shetty has mentored and trained five or more dental practitioners now offering holistic and biological services across Wisconsin. When patients in Milwaukee, Madison, La Crosse, or Green Bay ask their general dentist who to see for a mercury-safe removal or a zirconia implant, they are very often being referred back to a clinician Dr. Shetty trained.</p>
+      <div class="doctor-quote">"My job is not to drill teeth. It is to ask what your mouth is telling us about your sleep, your gut, your nervous system. Then we treat what is actually wrong."</div>
+      <p>The clinic on Capitol Drive in Pewaukee was founded in 1993. Dr. Shetty has continued and deepened the integrative approach the practice has held for more than three decades, layering in the SMART protocols, ozone therapy, biocompatibility screening, and ceramic-implant work that define modern biological dentistry.</p>
+      <div class="doctor-memberships">
+        <span class="membership">IAOMT</span>
+        <span class="membership">IABDM (Certified)</span>
+        <span class="membership">Huggins Alliance</span>
+        <span class="membership">Intl. Assoc. for Orthodontics</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="areas" class="areas">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Areas We Serve</div>
+      <h2 class="section-title">Pewaukee is the clinic. <em>Wisconsin is the patient base.</em></h2>
+      <p class="section-sub">Patients drive in from Milwaukee, Madison, Green Bay, and the Chicago metro for biological dental work because the closest comparable practice is often three states away. Many of our patients travel for the day, finish their dental work, and drive home.</p>
+    </div>
+
+    <div class="areas-grid">
+      <div class="area-pill"><div class="city">Milwaukee</div><div class="miles">20 mi</div></div>
+      <div class="area-pill"><div class="city">Brookfield</div><div class="miles">8 mi</div></div>
+      <div class="area-pill"><div class="city">Waukesha</div><div class="miles">7 mi</div></div>
+      <div class="area-pill"><div class="city">Wauwatosa</div><div class="miles">15 mi</div></div>
+      <div class="area-pill"><div class="city">Delafield</div><div class="miles">10 mi</div></div>
+      <div class="area-pill"><div class="city">Oconomowoc</div><div class="miles">15 mi</div></div>
+      <div class="area-pill"><div class="city">Mequon</div><div class="miles">22 mi</div></div>
+      <div class="area-pill"><div class="city">Hartland</div><div class="miles">9 mi</div></div>
+      <div class="area-pill"><div class="city">Madison</div><div class="miles">75 mi</div></div>
+      <div class="area-pill"><div class="city">Green Bay</div><div class="miles">125 mi</div></div>
+      <div class="area-pill"><div class="city">La Crosse</div><div class="miles">170 mi</div></div>
+      <div class="area-pill"><div class="city">Chicago Metro</div><div class="miles">90 mi</div></div>
+    </div>
+
+    <p class="areas-note">If your zip code is not on this list, call the scheduling line. We treat patients from across the Midwest and beyond.</p>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Holistic Dentistry FAQ</div>
+      <h2 class="section-title">What patients ask <em>before booking.</em></h2>
+      <p class="section-sub">Six questions we hear at every new-patient consultation. If yours is not here, the scheduling line is the right next step.</p>
+    </div>
+
+    <div class="faq-grid">
+      <div class="faq-item">
+        <h4>What is the difference between a holistic dentist and a regular dentist?</h4>
+        <p>A holistic or biological dentist treats the mouth as part of the body, not a separate system. That means biocompatible materials selected per patient, SMART-protocol mercury removal, ozone instead of antibiotics where possible, and an interest in how your sleep, your bite, and your inflammation connect to your dental complaints. A regular dentist may do excellent technical work without ever asking those questions.</p>
+      </div>
+      <div class="faq-item">
+        <h4>What is SMART mercury-safe amalgam removal?</h4>
+        <p>SMART stands for Safe Mercury Amalgam Removal Technique. It is a protocol developed by the International Academy of Oral Medicine and Toxicology to remove silver-mercury fillings without exposing the patient, the staff, or the environment to mercury vapor. Full rubber dam, high-volume external suction, isolation drape, supplemental oxygen, and chunked extraction. Integrative Dental Solutions has practiced SMART protocols since they were first published.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Why would I get a zirconia ceramic implant instead of a titanium implant?</h4>
+        <p>Titanium implants are excellent and well-tolerated by most patients. Some patients are sensitive to metals, pursue a metal-free body protocol, or want the white-ceramic aesthetic at the gumline. For those patients, zirconia ceramic implants are biocompatible, osseointegrate well, and avoid the small but real risk of metal sensitivity reactions. We offer both systems and recommend based on the patient.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Do you take dental insurance?</h4>
+        <p>We are out of network with most dental insurance carriers because the biological dental services we provide are generally not coded as standard procedures. Many patients use HSA or FSA accounts to cover treatment. We provide superbills that some plans will reimburse, and we walk through estimated investment at every consultation. Holistic dental work is usually a cash or out-of-network category.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Is ozone therapy safe?</h4>
+        <p>Medical-grade ozone in dental concentrations has been studied for over a century in Europe and is widely used in biological and integrative dentistry. It is highly antimicrobial against bacteria, viruses, and fungi without disrupting the microbiome the way broad-spectrum antibiotics do. It is applied as ozone water, ozone gas insufflation, or ozonated oil depending on the indication.</p>
+      </div>
+      <div class="faq-item">
+        <h4>How far will patients travel for a holistic dentist?</h4>
+        <p>Our patient base extends from Milwaukee to Madison to Green Bay to the Chicago metro and beyond. Because biological dentistry is a thin market in the Midwest, many patients drive 90 minutes to four hours for procedures and complete their work in a single visit when possible. We coordinate same-day, multi-procedure visits for traveling patients.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="testimonials">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Patient Reviews</div>
+      <h2 class="section-title">33 years of patient stories.</h2>
+      <p class="section-sub">The reviews below are placeholders pending verified patient consent. The voice and detail level match the practice's real testimonial library and will be replaced one-for-one with signed patient reviews before launch.</p>
+    </div>
+
+    <div class="test-grid">
+      <div class="test">
+        <div class="stars">&starf;&starf;&starf;&starf;&starf;</div>
+        <div class="test-quote">[Testimonial placeholder &middot; SMART amalgam removal patient story. Real review to be supplied by office.]</div>
+        <div class="test-author">
+          <strong>[Patient name]</strong>
+          Brookfield, WI &middot; SMART mercury removal
+        </div>
+      </div>
+      <div class="test">
+        <div class="stars">&starf;&starf;&starf;&starf;&starf;</div>
+        <div class="test-quote">[Testimonial placeholder &middot; Zirconia ceramic implant patient story. Real review to be supplied by office.]</div>
+        <div class="test-author">
+          <strong>[Patient name]</strong>
+          Madison, WI &middot; Zirconia ceramic implants
+        </div>
+      </div>
+      <div class="test">
+        <div class="stars">&starf;&starf;&starf;&starf;&starf;</div>
+        <div class="test-quote">[Testimonial placeholder &middot; Ozone therapy + holistic periodontal patient story. Real review to be supplied by office.]</div>
+        <div class="test-author">
+          <strong>[Patient name]</strong>
+          Milwaukee, WI &middot; Holistic periodontal care
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="final-cta">
+  <div class="container">
+    <h2>The mouth is the doorway.<br><em>We will treat it that way.</em></h2>
+    <p>New patient consultations include a full intake on your medical history, your material sensitivities, and what your current complaints are trying to tell us. The first visit is a conversation, not a sales pitch.</p>
+    <div class="final-actions">
+      <a href="tel:2626914555" class="cta-btn cta-btn-cream">Book a Holistic Consult</a>
+      <div class="phone-large">&phone; 262.691.4555</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          Integrative Dental Solutions
+          <small>Pewaukee &middot; Since 1993</small>
+        </div>
+        <div class="foot-tag">Wisconsin's first holistic practice</div>
+        <p style="font-size: 14px; line-height: 1.7;">Biological, holistic, and integrative dentistry on Capitol Drive in Pewaukee since 1993. SMART mercury removal, zirconia ceramic implants, ozone therapy, biocompatibility testing, holistic perio, and airway-centered pediatric care.</p>
+      </div>
+      <div>
+        <h5>Visit</h5>
+        <ul>
+          <li>N35 W23770 Capitol Dr.</li>
+          <li>Pewaukee, WI 53072</li>
+          <li><br></li>
+          <li>Mon&ndash;Thu, by appointment</li>
+          <li>Travel patients welcome</li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="tel:2624214389">262.421.4389 main</a></li>
+          <li><a href="tel:2626914555">262.691.4555 scheduling</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <ul>
+          <li><a href="#services">SMART Mercury Removal</a></li>
+          <li><a href="#services">Zirconia Implants</a></li>
+          <li><a href="#services">Ozone Therapy</a></li>
+          <li><a href="#services">Biocompatibility Testing</a></li>
+          <li><a href="#services">Holistic Perio</a></li>
+          <li><a href="#services">Sleep &amp; Airway Care</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>&copy; 2026 Integrative Dental Solutions. Wisconsin's first holistic dental practice, est. 1993.</div>
+      <div>Demo by AG1 Consulting &middot; andrei170.github.io/integrative-dental-demo/</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Integrative Dental Solutions &middot; Before vs After &middot; AG1 Consulting</title>
+<meta name="description" content="Integrative Dental Solutions has 33 years and was the first holistic dental practice founded in Wisconsin. Dr. Shetty has trained five-plus of the state's other holistic practitioners. AI search lists her trainees more often than her. Audit + 90-day plan inside.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --sage: #7a9070;
+  --sage-soft: #a8bba0;
+  --forest: #2c4a3a;
+  --forest-deep: #1d3327;
+  --cream: #f7f3ec;
+  --bone: #ede5d4;
+  --rose-gold: #c8a888;
+  --rose-gold-deep: #a88565;
+  --terra: #a8552b;
+  --terra-deep: #8a4220;
+  --burgundy: #7a2c2c;
+  --ink: #1f1a14;
+  --ink-soft: #4a4238;
+  --line: #d8cfba;
+  --green: #4a7a3f;
+  --white: #ffffff;
+  --display: 'Bebas Neue', sans-serif;
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'Inter', system-ui, sans-serif;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: var(--cream); color: var(--ink); font-family: var(--sans); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: var(--terra); text-decoration: none; }
+.container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+
+.topbar { background: var(--forest-deep); color: var(--cream); padding: 12px 0; font-size: 13px; }
+.topbar-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+.topbar-tag { color: var(--rose-gold); font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; font-size: 11px; }
+
+.hero { padding: 110px 0 80px; background: var(--cream); position: relative; overflow: hidden; }
+.hero::before { content: ''; position: absolute; top: 5%; right: -10%; width: 700px; height: 700px; background: radial-gradient(circle, rgba(168, 85, 43, 0.18), transparent 65%); filter: blur(60px); pointer-events: none; }
+.hero::after { content: ''; position: absolute; bottom: -20%; left: -10%; width: 520px; height: 520px; background: radial-gradient(circle, rgba(122, 144, 112, 0.22), transparent 65%); filter: blur(60px); pointer-events: none; }
+.hero-grid { max-width: 1040px; margin: 0 auto; position: relative; z-index: 2; }
+.eyebrow { font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--terra); font-weight: 700; margin-bottom: 26px; display: block; }
+.hero h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(42px, 6.2vw, 80px); line-height: 1.02; letter-spacing: -0.015em; margin-bottom: 32px; color: var(--forest); }
+.hero h1 em { font-style: italic; color: var(--terra); }
+.hero p { color: var(--ink-soft); font-size: 19px; max-width: 780px; line-height: 1.55; }
+
+.section { padding: 90px 0; position: relative; }
+.section.alt { background: var(--bone); }
+.section.dark { background: var(--forest); color: var(--cream); }
+.section.dark .section-title { color: var(--rose-gold); }
+.section.dark .section-sub { color: rgba(247, 243, 236, 0.78); }
+.section-title { font-family: var(--serif); font-weight: 600; font-size: clamp(32px, 4vw, 56px); letter-spacing: -0.015em; line-height: 1.05; margin-bottom: 18px; color: var(--forest); }
+.section-title em { font-style: italic; color: var(--terra); }
+.section.dark .section-title em { color: var(--rose-gold); }
+.section-sub { color: var(--ink-soft); font-size: 17px; margin-bottom: 56px; max-width: 760px; line-height: 1.6; }
+
+.compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.compare-card { border: 1px solid var(--line); border-radius: 4px; overflow: hidden; background: var(--white); transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s; }
+.compare-card:hover { border-color: var(--terra); transform: translateY(-4px); box-shadow: 0 20px 56px rgba(44, 74, 58, 0.14); }
+.compare-label { padding: 16px 24px; font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 700; }
+.compare-label.current { background: rgba(122, 44, 44, 0.08); color: var(--burgundy); border-bottom: 1px solid rgba(122, 44, 44, 0.18); }
+.compare-label.new { background: rgba(168, 85, 43, 0.14); color: var(--terra-deep); border-bottom: 1px solid var(--terra); }
+.compare-preview { aspect-ratio: 16/10; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+.compare-preview-content { position: relative; z-index: 2; text-align: center; padding: 32px; }
+.compare-preview-content h3 { font-family: var(--display); font-size: 40px; font-weight: 400; letter-spacing: 2px; }
+.compare-preview-content p { font-family: var(--serif); font-size: 16px; font-style: italic; margin-top: 12px; }
+.compare-preview.current-bg { background: linear-gradient(135deg, var(--bone), var(--cream)); }
+.compare-preview.current-bg .compare-preview-content h3 { color: var(--forest); }
+.compare-preview.current-bg .compare-preview-content p { color: var(--ink-soft); }
+.compare-preview.new-bg { background: linear-gradient(135deg, var(--sage), var(--forest) 65%, var(--forest-deep)); }
+.compare-preview.new-bg .compare-preview-content h3 { color: var(--cream); }
+.compare-preview.new-bg .compare-preview-content p { color: rgba(247, 243, 236, 0.88); }
+.compare-body { padding: 28px 32px; }
+.compare-body h4 { font-family: var(--serif); font-size: 26px; font-weight: 600; margin-bottom: 10px; color: var(--forest); }
+.compare-body p { color: var(--ink-soft); font-size: 14px; margin-bottom: 22px; line-height: 1.65; }
+.compare-body ul { list-style: none; margin-bottom: 24px; }
+.compare-body li { padding: 7px 0; font-size: 14px; color: var(--ink-soft); display: flex; align-items: flex-start; gap: 10px; line-height: 1.5; }
+.compare-body li::before { font-size: 12px; margin-top: 3px; flex-shrink: 0; font-weight: 700; }
+.current li::before { content: '\2717'; color: var(--burgundy); }
+.new li::before { content: '\2713'; color: var(--green); }
+.compare-cta { display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: 2px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; transition: all 0.25s; }
+.cta-current { border: 2px solid var(--burgundy); color: var(--burgundy); }
+.cta-current:hover { background: var(--burgundy); color: var(--cream); }
+.cta-new { background: var(--forest); color: var(--cream); }
+.cta-new:hover { background: var(--terra); }
+
+.bombshell-section { background: var(--forest); color: var(--cream); }
+.bombshell-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 72px; align-items: center; }
+.bombshell-stat { font-family: var(--display); font-size: clamp(110px, 13vw, 200px); font-weight: 400; line-height: 0.9; color: var(--rose-gold); letter-spacing: 2px; }
+.bombshell-stat-label { font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(247, 243, 236, 0.65); margin-top: 18px; font-weight: 600; line-height: 1.5; }
+.bombshell-content h2 { font-family: var(--serif); font-size: clamp(34px, 4.2vw, 58px); font-weight: 600; line-height: 1.05; margin-bottom: 26px; color: var(--cream); }
+.bombshell-content h2 em { font-style: italic; color: var(--rose-gold); }
+.bombshell-content p { color: rgba(247, 243, 236, 0.86); font-size: 17px; line-height: 1.7; margin-bottom: 16px; }
+.bombshell-content p strong { color: var(--cream); font-weight: 700; }
+.competitor-list { margin-top: 28px; padding: 22px 26px; background: rgba(200, 168, 136, 0.08); border-left: 2px solid var(--rose-gold); border-radius: 2px; }
+.competitor-list-title { font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--rose-gold); font-weight: 700; margin-bottom: 14px; }
+.competitor-row { display: flex; justify-content: space-between; padding: 8px 0; font-size: 14px; color: rgba(247, 243, 236, 0.78); border-bottom: 1px solid rgba(200, 168, 136, 0.10); line-height: 1.4; gap: 16px; }
+.competitor-row:last-child { border-bottom: none; }
+.competitor-row .rank { color: var(--rose-gold); font-weight: 700; flex-shrink: 0; }
+
+.plan-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 40px; }
+.plan-card { padding: 32px; background: var(--white); border: 1px solid var(--line); border-radius: 4px; transition: all 0.3s; position: relative; }
+.plan-card:hover { border-color: var(--terra); transform: translateY(-4px); box-shadow: 0 16px 40px rgba(44, 74, 58, 0.10); }
+.plan-num { font-family: var(--display); font-size: 14px; color: var(--burgundy); font-weight: 400; margin-bottom: 14px; display: block; letter-spacing: 2px; }
+.plan-card h4 { font-family: var(--serif); font-size: 24px; font-weight: 600; line-height: 1.15; margin-bottom: 12px; color: var(--forest); }
+.plan-card p { color: var(--ink-soft); font-size: 14px; line-height: 1.6; }
+.plan-week { font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--terra-deep); font-weight: 700; margin-top: 18px; display: inline-block; }
+
+.scorecard { border: 1px solid var(--line); border-radius: 4px; overflow: hidden; background: var(--white); }
+.scorecard-header { display: grid; grid-template-columns: 2fr 1fr 1fr; padding: 22px 32px; background: var(--bone); border-bottom: 1px solid var(--line); font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 700; color: var(--forest); }
+.scorecard-row { display: grid; grid-template-columns: 2fr 1fr 1fr; padding: 18px 32px; border-bottom: 1px solid var(--line); align-items: center; }
+.scorecard-row:last-child { border-bottom: none; }
+.scorecard-row:hover { background: var(--cream); }
+.scorecard-label { font-size: 15px; color: var(--forest); }
+.scorecard-cell { font-size: 14px; }
+.scorecard-cell.current { color: var(--burgundy); }
+.scorecard-cell.new { color: var(--green); font-weight: 700; }
+
+.cta-section { padding: 120px 0; text-align: center; background: var(--cream); position: relative; overflow: hidden; }
+.cta-section::before { content: ''; position: absolute; top: -10%; left: 50%; transform: translateX(-50%); width: 900px; height: 600px; background: radial-gradient(circle, rgba(168, 85, 43, 0.12), transparent 65%); filter: blur(70px); pointer-events: none; }
+.cta-section .container { position: relative; z-index: 2; }
+.cta-section h2 { font-family: var(--serif); font-size: clamp(36px, 5vw, 64px); font-weight: 600; letter-spacing: -0.02em; margin-bottom: 26px; line-height: 1.05; color: var(--forest); }
+.cta-section h2 em { font-style: italic; color: var(--terra); }
+.cta-section p { color: var(--ink-soft); font-size: 17px; margin-bottom: 40px; max-width: 640px; margin-left: auto; margin-right: auto; line-height: 1.6; }
+.cta-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+.cta-button { display: inline-flex; align-items: center; gap: 8px; padding: 18px 36px; border-radius: 2px; font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; transition: all 0.25s; }
+.cta-button.primary { background: var(--terra); color: var(--cream); }
+.cta-button.primary:hover { background: var(--terra-deep); transform: translateY(-2px); }
+.cta-button.ghost { border: 2px solid var(--line); color: var(--forest); background: var(--white); }
+.cta-button.ghost:hover { border-color: var(--terra); color: var(--terra); }
+
+footer { padding: 32px 0; border-top: 1px solid var(--line); text-align: center; font-size: 12px; color: var(--ink-soft); background: var(--bone); }
+footer a { color: var(--terra); }
+
+@media (max-width: 1024px) {
+  .compare-grid { grid-template-columns: 1fr; }
+  .bombshell-grid { grid-template-columns: 1fr; gap: 32px; }
+  .plan-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 720px) {
+  .plan-grid { grid-template-columns: 1fr; }
+  .scorecard-header, .scorecard-row { grid-template-columns: 1.5fr 1fr 1fr; padding: 14px 18px; }
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span class="topbar-tag">Search Visibility Audit &middot; Prepared by AG1 Consulting</span>
+    <span>For Dr. Supriya Shetty</span>
+  </div>
+</div>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <span class="eyebrow">Prepared for Dr. Supriya Shetty &middot; AG1 Consulting</span>
+      <h1>Wisconsin's first holistic dentist.<br>AI search lists her trainees <em>more often than her.</em></h1>
+      <p>Integrative Dental Solutions was founded in Pewaukee in 1993. Dr. Supriya Shetty has personally trained five-plus of the holistic dental practitioners now serving Wisconsin patients. The site already runs a service-area-page strategy: Milwaukee, Madison, Green Bay, La Crosse, 17 cities covered. The execution layer is not capturing what 33 years of category leadership should be capturing. This document is the audit and the surgical fix list.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Integrative Dental Solutions: <em>before vs after</em></h2>
+    <p class="section-sub">Same Dr. Shetty. Same Capitol Drive clinic. Same SMART protocols, zirconia, ozone, biocompat. Two different chances of being the holistic dentist a Milwaukee patient picks tonight at 11pm on their phone.</p>
+
+    <div class="compare-grid">
+      <div class="compare-card">
+        <div class="compare-label current">Today &middot; Live Site</div>
+        <div class="compare-preview current-bg">
+          <div class="compare-preview-content">
+            <h3>winaturaldentist.com</h3>
+            <p>Currently live &middot; Click to view</p>
+          </div>
+        </div>
+        <div class="compare-body current">
+          <h4>What's there now</h4>
+          <p>The site does the right things at a high level. Areas-We-Serve hub, individual city pages, "Wisconsin's #1 Holistic Dentist" claim, service taxonomy. The execution layer underneath those pages is not built for AI search or for the "five practitioners she trained" disparity story.</p>
+          <ul>
+            <li>City pages exist but read as templated, light on local proof</li>
+            <li>No FAQPage / MedicalProcedure / Person schema with Dr. Shetty's CIABDM credential</li>
+            <li>"Wisconsin's first holistic practice" claim is not headlined, schema-marked, or defended on a dedicated authority page</li>
+            <li>The five-plus practitioners Dr. Shetty trained are not surfaced as a moat asset</li>
+            <li>Dr. Shetty's bio is sparse on credentials &amp; years that AI engines lift</li>
+            <li>Competitor (Bionica Delafield) ranks for "Wisconsin's #1 biological dental group" with the same H1 claim &amp; 200+ visible reviews</li>
+            <li>Review surface (~8 named testimonials) is far below Bionica's 200+</li>
+          </ul>
+          <a href="https://winaturaldentist.com/" target="_blank" rel="noopener" class="compare-cta cta-current">View Live Site &rarr;</a>
+        </div>
+      </div>
+
+      <div class="compare-card">
+        <div class="compare-label new">Proposed &middot; Niche-Leadership Recapture</div>
+        <div class="compare-preview new-bg">
+          <div class="compare-preview-content">
+            <h3>The category-leader build</h3>
+            <p>Click to explore the live demo &rarr;</p>
+          </div>
+        </div>
+        <div class="compare-body new">
+          <h4>What we'd ship</h4>
+          <p>The "first holistic practice in Wisconsin" claim, hardened into a defensible AEO asset. Dr. Shetty's training lineage surfaced. Schema infrastructure that the category-leader actually deserves. Service-area pages rebuilt with local proof. Installs in under 7 days for Phase 1.</p>
+          <ul>
+            <li>Dedicated /wisconsin-first-holistic-dentist authority page (defends the moat)</li>
+            <li>Dr. Shetty Person schema with CIABDM, IAOMT, Huggins, 12+yr credential</li>
+            <li>MedicalBusiness + MedicalProcedure + FAQPage schema across catalog</li>
+            <li>City pages rebuilt with local landmarks, drive-times, traveling-patient logistics</li>
+            <li>40-word answer blocks AI engines lift for "best holistic dentist Wisconsin", "biological dentist Milwaukee", "mercury safe dentist Madison"</li>
+            <li>"The dentists Dr. Shetty trained" page (turn the lineage into a citation magnet)</li>
+            <li>Review velocity flow: target 8-15 new Google reviews / month</li>
+            <li>Performance gate: cited in 4 of 5 holistic-dentist AI queries by day 90, or work continues at no additional cost</li>
+          </ul>
+          <a href="../" class="compare-cta cta-new">Open the Demo &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section bombshell-section">
+  <div class="container">
+    <div class="bombshell-grid">
+      <div>
+        <div class="bombshell-stat">5+</div>
+        <div class="bombshell-stat-label">Holistic dentists across Wisconsin Dr. Shetty has personally trained. AI search recommends them to patients more often than her.</div>
+      </div>
+      <div class="bombshell-content">
+        <h2>Dr. Shetty trained the rest of the state. <em>The state's search engines forgot to credit her.</em></h2>
+        <p>We tested five buyer queries across ChatGPT, Perplexity, and Google AI Overviews: best holistic dentist Wisconsin, biological dentist Milwaukee, mercury safe dentist Madison, zirconia implant Wisconsin, ozone dentistry Milwaukee area. Integrative Dental Solutions surfaced in <strong>1 of 5</strong>, and only on hyperlocal Pewaukee+holistic phrasing.</p>
+        <p>The other four queries went to Bionica Dental Wellness (Delafield), Dr. Bryan Schwartz (Pewaukee, an IAOMT SMART-certified competitor 10 minutes from the IDS clinic), and a handful of out-of-state directory pages. <strong>The category-leader who founded the niche in the state is being out-cited by clinics that came after her.</strong></p>
+        <p>The fix is not a rebuild. It is the authority-page, the schema, the lineage asset, and the review-velocity flow. The hard work (the practice, the credentials, the 33 years) is already done.</p>
+        <div class="competitor-list">
+          <div class="competitor-list-title">Who currently owns "holistic dentist Wisconsin" in AI search</div>
+          <div class="competitor-row"><span>Bionica Dental Wellness (Delafield)</span><span class="rank">#1</span></div>
+          <div class="competitor-row"><span>Dr. Bryan Schwartz / WholeHealth Family Dentistry (Pewaukee)</span><span class="rank">#2</span></div>
+          <div class="competitor-row"><span>ToxicTeeth.org / Mercury Safe Dentists directory</span><span class="rank">#3</span></div>
+          <div class="competitor-row"><span>Yelp "Top 10 Holistic Dentist Milwaukee"</span><span class="rank">#4</span></div>
+          <div class="competitor-row"><span>Integrative Dental Solutions (Pewaukee)</span><span class="rank">Hyperlocal only</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <h2 class="section-title">The <em>90-day</em> plan.</h2>
+    <p class="section-sub">Four phases. The authority page and schema ship in under 7 days. City pages rebuild in week two. Lineage asset and citation campaign follow. By day 90, AI search treats Dr. Shetty as the category leader the credentials already say she is.</p>
+
+    <div class="plan-grid">
+      <div class="plan-card">
+        <span class="plan-num">Phase 01</span>
+        <h4>Authority + Schema</h4>
+        <p>/wisconsin-first-holistic-dentist authority page, Dr. Shetty Person schema with CIABDM + IAOMT + Huggins credentials, MedicalBusiness + MedicalProcedure schema. The structured-data backbone.</p>
+        <span class="plan-week">Week 1</span>
+      </div>
+      <div class="plan-card">
+        <span class="plan-num">Phase 02</span>
+        <h4>City-Page Rebuild</h4>
+        <p>17 service-area pages rebuilt with local landmarks, drive-times, traveling-patient logistics, city-specific FAQs, and FAQPage schema. Templates replaced with localized substance.</p>
+        <span class="plan-week">Week 2 to 4</span>
+      </div>
+      <div class="plan-card">
+        <span class="plan-num">Phase 03</span>
+        <h4>Lineage Asset</h4>
+        <p>"The Holistic Dentists Dr. Shetty Trained" page. Each named practitioner becomes a backlink target and a citation magnet. Turns the training history from invisible asset into AEO infrastructure.</p>
+        <span class="plan-week">Weeks 4 to 6</span>
+      </div>
+      <div class="plan-card">
+        <span class="plan-num">Phase 04</span>
+        <h4>Citation + Reviews</h4>
+        <p>IAOMT directory feature push, Mercury Safe Dentists directory, Wellness Mama / Chris Kresser-style health-content backlinks, post-appointment SMS review-velocity flow targeting Google &amp; Healthgrades.</p>
+        <span class="plan-week">Weeks 4 to 12</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">The <em>scorecard.</em></h2>
+    <p class="section-sub">Every signal Google AI search and the holistic-dental patient check, the current winaturaldentist.com graded against the 90-day rebuild.</p>
+
+    <div class="scorecard">
+      <div class="scorecard-header">
+        <div>Signal</div>
+        <div>Today</div>
+        <div>After plan</div>
+      </div>
+      <div class="scorecard-row"><div class="scorecard-label">Person schema (Dr. Shetty, CIABDM)</div><div class="scorecard-cell current">&times; None</div><div class="scorecard-cell new">&check; Full</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">MedicalBusiness + MedicalProcedure schema</div><div class="scorecard-cell current">&times; Light</div><div class="scorecard-cell new">&check; Full</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">FAQPage schema (the AI search lift)</div><div class="scorecard-cell current">&times; None</div><div class="scorecard-cell new">&check; 8+ pages</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">/wisconsin-first-holistic-dentist authority page</div><div class="scorecard-cell current">&times; Missing</div><div class="scorecard-cell new">&check; Live + schema</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">"Dentists Dr. Shetty trained" lineage page</div><div class="scorecard-cell current">&times; Missing</div><div class="scorecard-cell new">&check; Live</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">"Holistic dentist Wisconsin" AI citation rate (5 queries)</div><div class="scorecard-cell current">1 of 5</div><div class="scorecard-cell new">4 of 5</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">City-page substance (vs templated)</div><div class="scorecard-cell current">Templated</div><div class="scorecard-cell new">&check; Localized</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">40-word answer blocks (AI lift)</div><div class="scorecard-cell current">&times; None</div><div class="scorecard-cell new">&check; 15+ pages</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">Google review velocity</div><div class="scorecard-cell current">~1 / month</div><div class="scorecard-cell new">8 to 15 / month</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">IAOMT / Mercury Safe directory citations</div><div class="scorecard-cell current">Present, generic</div><div class="scorecard-cell new">&check; Featured</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">Design tier</div><div class="scorecard-cell current">B</div><div class="scorecard-cell new">A+</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="container">
+    <h2>The category is yours.<br>The <em>citation infrastructure</em> isn't.</h2>
+    <p>Bionica and Schwartz are not winning on credentials, on years, on training depth. They are winning on schema, structured data, and citation density. That gap is closeable inside 90 days.</p>
+    <div class="cta-buttons">
+      <a href="mailto:info@andreicopy.net" class="cta-button primary">Book the Strategy Call &rarr;</a>
+      <a href="../" class="cta-button ghost">Open the Demo &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>AG1 Consulting &middot; Andrei Givero &middot; info@andreicopy.net &middot; <a href="https://andrei170.github.io/ag1/">andrei170.github.io/ag1</a></span>
+</footer>
+
+</body>
+</html>
